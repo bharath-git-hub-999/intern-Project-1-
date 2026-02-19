@@ -1,0 +1,275 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  /* background-color: #0b2d3a; */
+  /* background-image: url(C:\Users\bhara\OneDrive\Desktop\HTML\dark-blue-vector-background-with-tasty-food_6869-2110.avif) ;
+  background-repeat: no-repeat;
+  background-size: cover;
+  opacity: 0.4;
+  z-index: 0; */
+
+}
+.header {
+  background-color: #0b2d3a;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 60px;
+}
+
+header {
+  background-color: #0b2d3a;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 60px;
+}
+
+h1 {
+  color: white;
+}
+
+ul {
+  list-style: none;
+  display: flex;
+}
+
+li {
+  color: white;
+  margin-left: 40px;
+}
+.main {
+  background-color: #0b2d3a;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 60px;
+}
+
+.text h4 {
+  color: orange;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.text h2 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.text p {
+  margin-bottom: 30px;
+}
+
+.text button {
+  padding: 12px 25px;
+  background: transparent;
+  color: white;
+  border: 1px solid white;
+  cursor: pointer;
+}
+.image img {
+  border-radius: 50px;
+  border: 1px solid black;
+}
+button:hover {
+  background-color: orange;
+  color: white;
+}
+
+.text {
+  padding: 100px;
+}
+
+.carts {
+  display: flex;
+  background-color: #0b2d3a;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.box {
+  padding-left: 25px;
+}
+
+.box img {
+  border-radius: 20px;
+  border: 4px solid black;
+}
+
+.branch {
+  background-color: #0b2d3a;
+  display: flex;
+  justify-content: space-evenly;
+  height: 200px;
+  font-size: larger;
+  border: 2px solid black;
+  border-radius: 10px;
+}
+
+.cost {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #0b2d3a;
+}
+.quality {
+  display: flex;
+  background-color: #0b2d3a;
+  color: white;
+  padding: 80px 60px;
+  gap: 50px;
+}
+/* .cost table{
+    color: white;
+} */
+.tag {
+  color: orange;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.needs h2 {
+  font-size: 36px;
+  margin-bottom: 30px;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.card {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.card h5 {
+  margin-bottom: 10px;
+  font-size: 19px;
+}
+
+.card p {
+  line-height: 1.6;
+  font-size: 14px;
+}
+.event {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  background-repeat: no-repeat;
+  background-size: 50%;
+  background-image: url(https://media.istockphoto.com/id/465143196/photo/cooking-is-my-passion.jpg?s=612x612&w=0&k=20&c=n4P2pTmlMTPkmSUl9BQDJGnVKBVNiZ_2ocMNg_zqIUU=);
+}
+.chef {
+  padding-left: 400px;
+  padding-top: 25px;
+}
+.TESTIMONIALS {
+  text-align: center;
+  background-color: #0b2d3a;
+  padding-top: 20px;
+}
+.enter {
+  display: flex;
+  justify-content: space-around;
+}
+.test1 img {
+  float: right;
+}
+.test1 {
+  border: 2px solid black;
+  text-align: left;
+  border-radius: 20px;
+  width: 600px;
+  padding: 15px;
+}
+.TESTIMONIALS h3,
+h2 {
+  padding: 11px;
+}
+.enter p {
+  color: white;
+}
+.TESTIMONIALS h3 {
+  color: orange;
+}
+
+.blogs {
+  display: flex;
+  justify-content: center;
+}
+.blogbox {
+  width: 300px;
+  /* border: 1px solid black; */
+  border-radius: 12px;
+  margin-right: 25px;
+  padding: 12px;
+  justify-content: space-around;
+}
+.blog {
+  text-align: center;
+  background-color: #0b2d3a;
+  /* margin: 3px; */
+  padding: 8px;
+   /* background-image: url(C:\Users\bhara\OneDrive\Desktop\HTML\dark-blue-vector-background-with-tasty-food_6869-2110.avif) ;
+  background-repeat: no-repeat;
+  background-size: cover;
+  opacity: 1.0;
+  z-index: 1; */
+  
+}
+.blogbox h3 {
+  color: white;
+}
+.blogbox p,
+h3,
+h4 {
+  margin-top: 15px;
+}
+
+.forms{
+    display: flex;
+}
+
+.insideforms{
+    padding: 22px;
+    text-align: center;
+    font-size: 30px;
+    background-color: #0b2d3a;
+    border: 1px solid black;
+}
+.insideforms h1,p{
+    color: white;
+    margin-top: 22px;
+}
+input{
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+.tables{
+    background-color: #0b2d3a;
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    padding: 85px;
+}
+
+.footer{
+    width: 100%;
+    height: 60px;
+    display: flex;
+    justify-content: space-around;
+    background-color: #0b2d3a;
+    border: 1px solid black;
+}
+.tables h1{
+    color: red;
+}
+
+
